@@ -13,7 +13,7 @@ I build full-stack web applications and interactive tools, mostly with **Laravel
 
 | Project | What it is | Tech |
 |---|---|---|
-| **iOKU PASS** (Final Year Project)- PRIVATE | OKU parking sticker management system for MBSA with data entry assisted by Optical Character Recognition (OCR) | Laravel, PHP, MySQL, PaddleOCR, OpenCV |
+| **iOKU PASS** (Final Year Project) - PRIVATE | OKU parking sticker management system for MBSA with data entry assisted by Optical Character Recognition (OCR) | Laravel, PHP, MySQL, PaddleOCR, OpenCV |
 | [**JobFinder**](https://github.com/DANIAL3304/Part-timer-website) | Job portal with 3 user roles, role-based dashboards and a full hiring workflow | Spring Boot, Spring Security, MySQL |
 | [**Robotic Learning Platform**](https://github.com/DANIAL3304/robotic-learning-platform) · [Live demo](https://danial3304.github.io/robotic-learning-platform/) | Browser-based robotics labs: Kalman Filter simulator, sensor test bench and robot arm kinematics | JavaScript, p5.js, HTML Canvas |
 | [**studentCab**](https://github.com/DANIAL3304/studentCab_javaFx_Project) | Desktop application built with JavaFX | Java, JavaFX |
